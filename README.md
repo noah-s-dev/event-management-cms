@@ -40,7 +40,7 @@ This is a minimal event management CMS built with PHP and MySQL. It allows users
 
 ## Setup Instructions
 1. **Database Setup:**
-   - Create a MySQL database named `event_cms`.
+   - Create a MySQL database named `event_cms`
    - Import the `event_cms.sql` file to create the necessary tables and insert default categories.
 
 2. **Configuration:**
